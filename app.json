@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "sistema-alerta",
+    "slug": "sistema-alerta",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+       "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Precisamos da sua localização para mostrar os alertas perto de você e permitir que você crie novos relatos."
+      }
+    },
+    "android": {
+       "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyCkNB_XOLB8-u-vuX6QXwAv7T1Ci1WRe1I"
+        }
+      },
+      "package": "com.anonymous.sistemaAlerta"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
