@@ -67,8 +67,10 @@ Siga os passos abaixo para executar o aplicativo no seu ambiente de desenvolvime
   OBS: As chaves da API não foram incluidas, você precisará criar os proprios arquviso
 
 4. **Firebase**
+
   Crie um arquivo em src/config/firebaseConfig.js com suas credenciais:
 
+```bash
 import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
@@ -85,12 +87,15 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 export const auth = getAuth(app);
 export const db = getFirestore(app);
-
+```
 5. **Google Maps**
+
   Adicione sua chave no arquivo app.json dentro de android.config.googleMaps.apiKey.
 
-6. **Execute o Projeto**
+7. **Execute o Projeto**
+
   npx expo start -c
 
-7.  **Teste**
+9.  **Teste**
+
   Escaneie o QR Code gerado no terminal com o app Expo Go.
